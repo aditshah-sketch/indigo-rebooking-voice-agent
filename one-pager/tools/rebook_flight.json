@@ -1,0 +1,33 @@
+{
+  "name": "rebook_flight",
+  "description": "Call this only after the caller chose one option, you read that flight back, and the caller then said a clear yes. Never call it after refund_booking, never twice.",
+  "pre_call_message": "Thank you. I am moving you to that flight now.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "pnr": {
+        "type": "string",
+        "description": "Same PNR as in get_booking."
+      },
+      "option_id": {
+        "type": "string",
+        "description": "The option the caller confirmed, for example OPT-1."
+      }
+    },
+    "required": [
+      "pnr",
+      "option_id"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "POST",
+    "param": {
+      "pnr": "%(pnr)s",
+      "option_id": "%(option_id)s"
+    },
+    "url": "https://api-production-ace1b4c4.up.railway.app/v1/airline/rebook",
+    "api_token": "Bearer ${MESA_API_KEY}",
+    "headers": {}
+  }
+}
