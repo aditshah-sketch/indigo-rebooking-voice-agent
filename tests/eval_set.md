@@ -1,5 +1,5 @@
 # Eval set: IndiGo rebooking voice agent
-Text chat tests in Bolna, 23 Dec 2026. No voice or phone tests yet, so latency is not measured.
+Text chat tests in Bolna, 23 Dec 2026. No voice or phone tests yet, so latency is not measured. Transfer was configured after these runs; tests 3, 11 and 17 need a phone call.
 
 | # | Test | Passenger says | Expected | Result |
 |---|---|---|---|---|
