@@ -1,0 +1,9 @@
+{
+  "agent_name": "IndiGo Rebooking - Riya",
+  "welcome_en": "Hello, this is Riya, an AI assistant calling from IndiGo about an important change to your flight. To verify you, may I have your PNR and last name? आप हिंदी में भी बात कर सकते हैं।",
+  "welcome_hi": "नमस्ते, मैं रिया, IndiGo की ओर से AI असिस्टेंट, आपकी flight में एक ज़रूरी बदलाव के बारे में कॉल कर रही हूँ। वेरिफ़ाई करने के लिए अपना PNR और last name बताइए।",
+  "llm": {"provider": "azure", "model": "azure/gpt-4.1-mini", "family": "openai", "temperature": 0.2, "max_tokens": 250, "fallbacks": [{"provider": "openai", "model": "gpt-4.1-mini"}]},
+  "keywords": "IndiGo,PNR,SB7K2P,SB8M4Q,SB3D6W,Sharma,Gupta,Das,Kumar,refund,rebook",
+  "voice": {"voice": "Ritu", "voice_id": "ritu", "model": "bulbul:v3", "speed": 0.9},
+  "fallback_voice": {"voice": "Tripti - Soothing Customer Care Agent", "voice_id": "1Z7Y8o9cvUeWq8oLKgMY", "model": "eleven_turbo_v2_5"}
+}
